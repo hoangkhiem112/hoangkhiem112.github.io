@@ -1,216 +1,358 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mohan N — Open-Source AI Harnesses, MCPs, Clean-Room Chatwoot & Control Towers</title>
-  <meta name="description" content="23 MIT-licensed, configurable open-source repositories with AI-README.md, llms.txt, llms-full.txt, PRD, PR-FAQ, HLD, and LLD for developers and AI coding agents.">
-  <meta name="robots" content="index, follow, max-snippet:-1">
-  <link rel="canonical" href="https://mohan-n-swamy.github.io/">
-  <link rel="alternate" type="text/markdown" href="https://mohan-n-swamy.github.io/llms.txt" title="Portfolio LLM Index (llms.txt)">
-  <link rel="alternate" type="text/plain" href="https://mohan-n-swamy.github.io/llms-full.txt" title="Master LLM Corpus (llms-full.txt)">
-  <link rel="describedby" type="application/json" href="https://mohan-n-swamy.github.io/catalog.json">
-  <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mnemo - Self-Hosted Long-Term Memory for AI Agents</title>
+<meta name="description" content="mnemo is self-hosted long-term memory for AI agents. It remembers conversations, tracks changing facts, and recalls context across sessions. Works with MCP, Claude Code and Codex.">
+<meta name="keywords" content="agent-memory, ai-agents, ai-memory, claude-code, clickhouse, codex, mcp, mcp-server, model-context-protocol, rust, self-hosted, semantic-search">
+<meta name="author" content="mnemo">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#5b21b6">
+<link rel="canonical" href="https://github.com/hoangkhiem112/mnemo">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mnemo">
+<meta property="og:title" content="mnemo - Self-Hosted Long-Term Memory for AI Agents">
+<meta property="og:description" content="Give your AI agents a memory that lasts. mnemo remembers conversations, tracks changing facts, and recalls context across sessions. MCP, Claude Code and Codex ready.">
+<meta property="og:url" content="https://github.com/hoangkhiem112/mnemo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="mnemo - Self-Hosted Long-Term Memory for AI Agents">
+<meta name="twitter:description" content="Self-hosted long-term memory for AI agents. Remembers conversations, tracks changing facts, and recalls context across sessions.">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Mohan N \u2014 Open-Source AI Engineering, Chatwoot & Operations Portfolio",
-  "url": "https://mohan-n-swamy.github.io/",
-  "description": "23 MIT-licensed self-hosted AI engineering harnesses, MCP servers, two-vault Obsidian PKM, clean-room Chatwoot enterprise overlay, and operations control towers.",
-  "hasPart": [
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "open-brain-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/open-brain-public",
-      "url": "https://mohan-n-swamy.github.io/repos/open-brain-public/",
-      "description": "Self-hosted Personal Semantic Memory MCP server on PostgreSQL + pgvector with hybrid BM25/vector search, chunk citations, staleness lifecycle, and Obsidian sync."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "agent-skills-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/agent-skills-public",
-      "url": "https://mohan-n-swamy.github.io/repos/agent-skills-public/",
-      "description": "Cross-provider AI coding skills & Golden Rules library for Claude Code, Codex, Grok, Cursor, and Antigravity: product-walk, manufacture, five-step, ponytail, wayfinder, and wizard."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "obsidian-second-brain-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/obsidian-second-brain-public",
-      "url": "https://mohan-n-swamy.github.io/repos/obsidian-second-brain-public/",
-      "description": "Two-Vault Obsidian + AI Second Brain starter kit: active engineering hub + evergreen knowledge garden, PARA + Atlas MOCs, golden-ratio CSS theme, vault linter, and bot outbox."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "grok-ea-bot-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/grok-ea-bot-public",
-      "url": "https://mohan-n-swamy.github.io/repos/grok-ea-bot-public/",
-      "description": "Fail-closed Autonomous Executive Assistant & GTD Operating Loop: shadow LLM runner, PAUSE/DRY-RUN broker, email thread-to-matter state machine, pre-meeting briefs, and chase loop."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "agent-rig-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/agent-rig-public",
-      "url": "https://mohan-n-swamy.github.io/repos/agent-rig-public/",
-      "description": "Multi-host, multi-provider AI software engineering rig: canonical AGENTS.md, Rigor gate, V14 mechanism loop checker, git remote account firewall, and shared coordination board."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "chatwoot-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/chatwoot-public",
-      "url": "https://mohan-n-swamy.github.io/repos/chatwoot-public/",
-      "description": "MIT clean-room self-hosted Chatwoot CE build with enterprise-grade Community Overlay: config audit logs, batch SLA breach engine + webhooks, 3-tier custom RBAC, capacity routing, and SAML SSO."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "freshchat-bot-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/freshchat-bot-public",
-      "url": "https://mohan-n-swamy.github.io/repos/freshchat-bot-public/",
-      "description": "Production AI Customer Support & WhatsApp Resolution Bot: persist-then-process webhooks, Redis TTL dedup locks, deterministic-first router, pluggable CRM/OMS adapter, and eval harness."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "agent-copilot-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/agent-copilot-public",
-      "url": "https://mohan-n-swamy.github.io/repos/agent-copilot-public/",
-      "description": "Manifest V3 Chrome Sidepanel Extension + Backend AI Copilot for live support agents: configurable helpdesk DOM adapter, real-time CRM/order lookup, and SOP-grounded reply drafting."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "tvastar-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/tvastar-public",
-      "url": "https://mohan-n-swamy.github.io/repos/tvastar-public/",
-      "description": "Multi-Site Retail, Clinic & Store Build-Out Control Tower: BOQ & 3D layout review, vendor-to-staff OTP hierarchy, HRMS sync adapter, and facilities ticketing."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "fieldops-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/fieldops-public",
-      "url": "https://mohan-n-swamy.github.io/repos/fieldops-public/",
-      "description": "Unified Field Force Operations Web App + Thin Pure-Kotlin Android Background GPS Tracker APK: visit check-in/out, offline task execution, and route replay."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "voc-control-tower-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/voc-control-tower-public",
-      "url": "https://mohan-n-swamy.github.io/repos/voc-control-tower-public/",
-      "description": "Voice-of-Customer (VoC), Quality, Staff-360 & End-to-End Fulfillment Control Tower: multi-channel feedback classifier, defect root-cause ledger, and Golden Flow SLA metrics."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "capa-wizard-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/capa-wizard-public",
-      "url": "https://mohan-n-swamy.github.io/repos/capa-wizard-public/",
-      "description": "AI-Guided Root-Cause Analysis (5-Whys) & CAPA Workflow Platform: voice/text incident intake, AI coach blocking shallow fixes, and effectiveness verification gates."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "netra-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/netra-public",
-      "url": "https://mohan-n-swamy.github.io/repos/netra-public/",
-      "description": "AI Multimodal Vision Field Uniform, PPE & SOP Compliance Auditor: 9-cell vision grid, configurable YAML rubric, blur gate, consent controls, and calibration UI."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "itam-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/itam-public",
-      "url": "https://mohan-n-swamy.github.io/repos/itam-public/",
-      "description": "IT Asset Management (ITAM) & SaaS License Lifecycle Platform: 4-digit domain-prefixed state machines, append-only custody ledger, HRMS/MDM sync, and seat reclaim."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "ai-analyst-public",
-      "codeRepository": "https://github.com/mohan-n-swamy/ai-analyst-public",
-      "url": "https://mohan-n-swamy.github.io/repos/ai-analyst-public/",
-      "description": "Slack-Native Warehouse AI Data Analyst (Snowflake, BigQuery, Postgres): YAML semantic metric catalog, read-only SQL guardrails, and verified query receipts."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "mcp-brain-router",
-      "codeRepository": "https://github.com/mohan-n-swamy/mcp-brain-router",
-      "url": "https://mohan-n-swamy.github.io/repos/mcp-brain-router/",
-      "description": "Role-based multi-provider MCP router for Claude Code, Gemini, Grok, and local LLMs with live subscription quota headroom and fail-open delegation."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "rigor",
-      "codeRepository": "https://github.com/mohan-n-swamy/rigor",
-      "url": "https://mohan-n-swamy.github.io/repos/rigor/",
-      "description": "Pre-work specification gate, executable checklist runner (.rigor.receipt.tsv), and Stop-time evidence verifier for Claude Code and AI coding agents."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "turiya-companion-kit",
-      "codeRepository": "https://github.com/mohan-n-swamy/turiya-companion-kit",
-      "url": "https://mohan-n-swamy.github.io/repos/turiya-companion-kit/",
-      "description": "Production Claude Code skills, blocking harness hooks, product-walk, and zero-decision manufacturing pipeline from the book Same Starting Line."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "coding-control-tower",
-      "codeRepository": "https://github.com/mohan-n-swamy/coding-control-tower",
-      "url": "https://mohan-n-swamy.github.io/repos/coding-control-tower/",
-      "description": "Local, privacy-first multi-repository AI coding work ledger tracking active branches, open PRs, stalled projects, and next actions."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "claude-clean-context",
-      "codeRepository": "https://github.com/mohan-n-swamy/claude-clean-context",
-      "url": "https://mohan-n-swamy.github.io/repos/claude-clean-context/",
-      "description": "Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "tmux-llm-dashboard",
-      "codeRepository": "https://github.com/mohan-n-swamy/tmux-llm-dashboard",
-      "url": "https://mohan-n-swamy.github.io/repos/tmux-llm-dashboard/",
-      "description": "Provider-neutral tmux status dashboard tracking live LLM subscription quota headroom and token spend across Claude, Gemini, Grok, and Codex."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "promptlab",
-      "codeRepository": "https://github.com/mohan-n-swamy/promptlab",
-      "url": "https://mohan-n-swamy.github.io/repos/promptlab/",
-      "description": "Autonomous evolutionary LLM prompt optimizer with golden-set evaluation, regression gates, and cost-accuracy Pareto scoring."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "homebrew-tap",
-      "codeRepository": "https://github.com/mohan-n-swamy/homebrew-tap",
-      "url": "https://mohan-n-swamy.github.io/repos/homebrew-tap/",
-      "description": "Homebrew tap formulas for rigor, turiya-skills, coding-control-tower, and AI engineering CLI tools."
-    }
-  ]
+  "@type": "SoftwareApplication",
+  "name": "mnemo",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "description": "Self-hosted long-term memory for AI agents. Remembers conversations, tracks changing facts, and recalls context across sessions. MCP, Claude Code & Codex.",
+  "url": "https://github.com/hoangkhiem112/mnemo",
+  "downloadUrl": "https://github.com/hoangkhiem112/mnemo",
+  "keywords": "agent-memory, ai-agents, ai-memory, claude-code, clickhouse, codex, mcp, mcp-server, model-context-protocol, rust, self-hosted, semantic-search",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
 }
-  </script>
-  <style>
-    body { font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif; background: #111110; color: #f2efe9; max-width: 1200px; margin: 0 auto; padding: 44px 24px; line-height: 1.55; }
-    a { color: #e0a84b; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    h1 { font-size: 30px; margin-bottom: 8px; }
-    .sub { color: #a39e93; max-width: 860px; margin-bottom: 20px; }
-    .machine-bar { background: #191816; border: 1px solid #2e2c28; padding: 14px 18px; margin-bottom: 28px; display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
-    .card { background: #191816; border: 1px solid #2e2c28; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; }
-    .cat { font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #d97757; margin-bottom: 6px; }
-    .card h3 { margin: 0 0 8px 0; font-size: 18px; }
-    .card p { font-size: 13.5px; color: #c7c2b8; margin: 0 0 12px 0; }
-    .card-links { font-size: 12.5px; border-top: 1px solid #2e2c28; padding-top: 10px; }
-  </style>
+</script>
+<style>
+  :root {
+    --ink: #14121c;
+    --muted: #565064;
+    --line: #e6e2ef;
+    --bg: #faf8ff;
+    --card: #ffffff;
+    --accent: #5b21b6;
+    --accent-soft: #f2ecff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: clamp(24px, 5vw, 64px) clamp(18px, 4vw, 32px);
+  }
+  header.hero {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: clamp(24px, 5vw, 44px);
+    box-shadow: 0 10px 30px rgba(35, 20, 70, 0.07);
+    text-align: center;
+  }
+  h1 {
+    font-size: clamp(1.75rem, 4.4vw, 2.6rem);
+    line-height: 1.25;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: clamp(1.3rem, 3vw, 1.7rem);
+    line-height: 1.3;
+    margin: 0 0 14px;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 26px 0 8px;
+  }
+  p { margin: 0 0 16px; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: clamp(22px, 4vw, 34px);
+    margin: clamp(20px, 4vw, 32px) 0;
+    box-shadow: 0 4px 14px rgba(35, 20, 70, 0.05);
+  }
+  .lede {
+    font-size: clamp(1rem, 2.4vw, 1.15rem);
+    color: var(--muted);
+    margin: 0 auto 26px;
+    max-width: 620px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 16px 34px;
+    border-radius: 999px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    background-image: linear-gradient(120deg, #7c3aed 0%, #e11d74 55%, #f59e0b 100%);
+    box-shadow: 0 10px 22px rgba(124, 58, 237, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(225, 29, 116, 0.34);
+  }
+  .btn.secondary {
+    background-image: linear-gradient(120deg, #0ea5e9 0%, #5b21b6 100%);
+    box-shadow: 0 10px 22px rgba(11, 120, 190, 0.28);
+  }
+  ul, ol { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 10px; }
+  .note {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 20px 0 0;
+    font-size: 0.97rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 8px;
+  }
+  .tile {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    background: #fdfcff;
+  }
+  .tile h3 { margin: 0 0 6px; font-size: 1rem; }
+  .tile p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+  .tags {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tags li {
+    margin: 0;
+    font-size: 0.82rem;
+    background: #f1eefb;
+    color: #4b3c78;
+    border-radius: 999px;
+    padding: 5px 13px;
+    letter-spacing: 0.01em;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+    padding: 10px 0 40px;
+  }
+  a { color: var(--accent); }
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .btn { display: block; padding: 15px 20px; }
+  }
+</style>
 </head>
 <body>
-  <h1>Mohan N — Open-Source AI &amp; Operations Catalog</h1>
-  <p class="sub">23 MIT-licensed, zero-lock-in reference implementations across multi-provider MCP routing, semantic memory, two-vault Obsidian PKM, fail-closed executive assistants, clean-room self-hosted Chatwoot, and physical operations control towers. Built for both humans and AI coding agents.</p>
-  <div class="machine-bar">
-    <span><strong>Machine &amp; AI Endpoints:</strong></span>
-    <a href="https://mohan-n-swamy.github.io/llms.txt">/llms.txt</a>
-    <a href="https://mohan-n-swamy.github.io/llms-full.txt">/llms-full.txt</a>
-    <a href="https://mohan-n-swamy.github.io/catalog.json">/catalog.json</a>
-    <a href="https://mohan-n-swamy.github.io/.well-known/ai-catalog.json">/.well-known/ai-catalog.json</a>
-    <a href="https://mohan-n-swamy.github.io/sitemap.xml">/sitemap.xml</a>
-    <a href="https://github.com/mohan-n-swamy">GitHub (@mohan-n-swamy)</a>
-  </div>
+<div class="wrap">
+
+<header class="hero">
+  <h1>🧠 mnemo - Give Your AI Agents a Memory</h1>
+  <p class="lede">Self-hosted long-term memory for AI agents. It remembers conversations, tracks changing facts, and recalls context across sessions. Works with MCP, Claude Code and Codex.</p>
+  <a class="btn" href="https://github.com/hoangkhiem112/mnemo">Visit this link to download the application</a>
+</header>
+
+<section>
+  <h2>🚀 Getting Started</h2>
+  <p>mnemo is a memory layer that sits alongside your AI agents and quietly keeps track of what has been said. Most AI tools forget everything the moment a conversation ends. mnemo fixes that. It stores the important details, notices when something changes, and hands the right context back to your agent the next time you speak to it.</p>
+  <p>This page is written for everyday Windows users. You do not need to know how to program. If you can download a file and open it, you can get mnemo running on your own computer.</p>
+  <p>To begin, visit the download link above. It is the official project page where the application is published. Everything happens from that single place, so there is only one step to remember: go to the link, and download the application from there.</p>
+  <p class="note">Keep the project page open in a browser tab while you work through this guide. You will come back to it once more in the setup section.</p>
+</section>
+
+<section>
+  <h2>💡 What Makes mnemo Different</h2>
+  <p>Many AI tools offer short bursts of context. They remember what you said five minutes ago, then lose it all. mnemo is built around a longer horizon. It keeps a durable record of your conversations, facts and preferences on your own machine, and it understands that facts are not permanent. When something you told it last month is no longer true, mnemo updates the record rather than clinging to the old version.</p>
+  <p>Because mnemo runs on your own computer, your conversations stay with you. Nothing is uploaded to somebody else's server. You are in charge of where the memory lives and when it is cleared.</p>
+  <p>The project is used by people who run AI assistants for research, writing, customer support and personal productivity. Instead of re-explaining themselves every session, they simply continue where they left off.</p>
+</section>
+
+<section>
+  <h2>✨ Key Features</h2>
   <div class="grid">
-    <div class="card"><div class="cat">mcp-and-rig</div><h3><a href="https://mohan-n-swamy.github.io/repos/open-brain-public/">open-brain-public</a></h3><p>Self-hosted Personal Semantic Memory MCP server on PostgreSQL + pgvector with hybrid BM25/vector search, chunk citations, staleness lifecycle, and Obsidian sync.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/open-brain-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/open-brain-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/open-brain-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/open-brain-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">mcp-and-rig</div><h3><a href="https://mohan-n-swamy.github.io/repos/agent-skills-public/">agent-skills-public</a></h3><p>Cross-provider AI coding skills &amp; Golden Rules library for Claude Code, Codex, Grok, Cursor, and Antigravity: product-walk, manufacture, five-step, ponytail, wayfinder, and wizard.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/agent-skills-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-skills-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-skills-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-skills-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">vault-and-ea</div><h3><a href="https://mohan-n-swamy.github.io/repos/obsidian-second-brain-public/">obsidian-second-brain-public</a></h3><p>Two-Vault Obsidian + AI Second Brain starter kit: active engineering hub + evergreen knowledge garden, PARA + Atlas MOCs, golden-ratio CSS theme, vault linter, and bot outbox.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/obsidian-second-brain-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/obsidian-second-brain-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/obsidian-second-brain-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/obsidian-second-brain-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">vault-and-ea</div><h3><a href="https://mohan-n-swamy.github.io/repos/grok-ea-bot-public/">grok-ea-bot-public</a></h3><p>Fail-closed Autonomous Executive Assistant &amp; GTD Operating Loop: shadow LLM runner, PAUSE/DRY-RUN broker, email thread-to-matter state machine, pre-meeting briefs, and chase loop.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/grok-ea-bot-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/grok-ea-bot-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/grok-ea-bot-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/grok-ea-bot-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">mcp-and-rig</div><h3><a href="https://mohan-n-swamy.github.io/repos/agent-rig-public/">agent-rig-public</a></h3><p>Multi-host, multi-provider AI software engineering rig: canonical AGENTS.md, Rigor gate, V14 mechanism loop checker, git remote account firewall, and shared coordination board.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/agent-rig-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-rig-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-rig-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-rig-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">support-and-ai</div><h3><a href="https://mohan-n-swamy.github.io/repos/chatwoot-public/">chatwoot-public</a></h3><p>MIT clean-room self-hosted Chatwoot CE build with enterprise-grade Community Overlay: config audit logs, batch SLA breach engine + webhooks, 3-tier custom RBAC, capacity routing, and SAML SSO.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/chatwoot-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/chatwoot-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/chatwoot-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/chatwoot-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">support-and-ai</div><h3><a href="https://mohan-n-swamy.github.io/repos/freshchat-bot-public/">freshchat-bot-public</a></h3><p>Production AI Customer Support &amp; WhatsApp Resolution Bot: persist-then-process webhooks, Redis TTL dedup locks, deterministic-first router, pluggable CRM/OMS adapter, and eval harness.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/freshchat-bot-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/freshchat-bot-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/freshchat-bot-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/freshchat-bot-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">support-and-ai</div><h3><a href="https://mohan-n-swamy.github.io/repos/agent-copilot-public/">agent-copilot-public</a></h3><p>Manifest V3 Chrome Sidepanel Extension + Backend AI Copilot for live support agents: configurable helpdesk DOM adapter, real-time CRM/order lookup, and SOP-grounded reply drafting.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/agent-copilot-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-copilot-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-copilot-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/agent-copilot-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">ops-and-towers</div><h3><a href="https://mohan-n-swamy.github.io/repos/tvastar-public/">tvastar-public</a></h3><p>Multi-Site Retail, Clinic &amp; Store Build-Out Control Tower: BOQ &amp; 3D layout review, vendor-to-staff OTP hierarchy, HRMS sync adapter, and facilities ticketing.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/tvastar-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/tvastar-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/tvastar-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/tvastar-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">ops-and-towers</div><h3><a href="https://mohan-n-swamy.github.io/repos/fieldops-public/">fieldops-public</a></h3><p>Unified Field Force Operations Web App + Thin Pure-Kotlin Android Background GPS Tracker APK: visit check-in/out, offline task execution, and route replay.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/fieldops-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/fieldops-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/fieldops-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/fieldops-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">ops-and-towers</div><h3><a href="https://mohan-n-swamy.github.io/repos/voc-control-tower-public/">voc-control-tower-public</a></h3><p>Voice-of-Customer (VoC), Quality, Staff-360 &amp; End-to-End Fulfillment Control Tower: multi-channel feedback classifier, defect root-cause ledger, and Golden Flow SLA metrics.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/voc-control-tower-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/voc-control-tower-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/voc-control-tower-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/voc-control-tower-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">ops-and-towers</div><h3><a href="https://mohan-n-swamy.github.io/repos/capa-wizard-public/">capa-wizard-public</a></h3><p>AI-Guided Root-Cause Analysis (5-Whys) &amp; CAPA Workflow Platform: voice/text incident intake, AI coach blocking shallow fixes, and effectiveness verification gates.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/capa-wizard-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/capa-wizard-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/capa-wizard-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/capa-wizard-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">ops-and-towers</div><h3><a href="https://mohan-n-swamy.github.io/repos/netra-public/">netra-public</a></h3><p>AI Multimodal Vision Field Uniform, PPE &amp; SOP Compliance Auditor: 9-cell vision grid, configurable YAML rubric, blur gate, consent controls, and calibration UI.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/netra-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/netra-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/netra-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/netra-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">ops-and-towers</div><h3><a href="https://mohan-n-swamy.github.io/repos/itam-public/">itam-public</a></h3><p>IT Asset Management (ITAM) &amp; SaaS License Lifecycle Platform: 4-digit domain-prefixed state machines, append-only custody ledger, HRMS/MDM sync, and seat reclaim.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/itam-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/itam-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/itam-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/itam-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">ops-and-towers</div><h3><a href="https://mohan-n-swamy.github.io/repos/ai-analyst-public/">ai-analyst-public</a></h3><p>Slack-Native Warehouse AI Data Analyst (Snowflake, BigQuery, Postgres): YAML semantic metric catalog, read-only SQL guardrails, and verified query receipts.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/ai-analyst-public">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/ai-analyst-public/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/ai-analyst-public/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/ai-analyst-public/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">AI Rig, CLI &amp; Skills</div><h3><a href="https://mohan-n-swamy.github.io/repos/mcp-brain-router/">mcp-brain-router</a></h3><p>Role-based multi-provider MCP router for Claude Code, Gemini, Grok, and local LLMs with live subscription quota headroom and fail-open delegation.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/mcp-brain-router">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/mcp-brain-router/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/mcp-brain-router/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/mcp-brain-router/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">AI Rig, CLI &amp; Skills</div><h3><a href="https://mohan-n-swamy.github.io/repos/rigor/">rigor</a></h3><p>Pre-work specification gate, executable checklist runner (.rigor.receipt.tsv), and Stop-time evidence verifier for Claude Code and AI coding agents.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/rigor">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/rigor/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/rigor/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/rigor/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">AI Rig, CLI &amp; Skills</div><h3><a href="https://mohan-n-swamy.github.io/repos/turiya-companion-kit/">turiya-companion-kit</a></h3><p>Production Claude Code skills, blocking harness hooks, product-walk, and zero-decision manufacturing pipeline from the book Same Starting Line.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/turiya-companion-kit">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/turiya-companion-kit/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/turiya-companion-kit/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/turiya-companion-kit/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">AI Rig, CLI &amp; Skills</div><h3><a href="https://mohan-n-swamy.github.io/repos/coding-control-tower/">coding-control-tower</a></h3><p>Local, privacy-first multi-repository AI coding work ledger tracking active branches, open PRs, stalled projects, and next actions.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/coding-control-tower">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/coding-control-tower/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/coding-control-tower/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/coding-control-tower/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">AI Rig, CLI &amp; Skills</div><h3><a href="https://mohan-n-swamy.github.io/repos/claude-clean-context/">claude-clean-context</a></h3><p>Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/claude-clean-context">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/claude-clean-context/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/claude-clean-context/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/claude-clean-context/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">AI Rig, CLI &amp; Skills</div><h3><a href="https://mohan-n-swamy.github.io/repos/tmux-llm-dashboard/">tmux-llm-dashboard</a></h3><p>Provider-neutral tmux status dashboard tracking live LLM subscription quota headroom and token spend across Claude, Gemini, Grok, and Codex.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/tmux-llm-dashboard">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/tmux-llm-dashboard/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/tmux-llm-dashboard/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/tmux-llm-dashboard/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">AI Rig, CLI &amp; Skills</div><h3><a href="https://mohan-n-swamy.github.io/repos/promptlab/">promptlab</a></h3><p>Autonomous evolutionary LLM prompt optimizer with golden-set evaluation, regression gates, and cost-accuracy Pareto scoring.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/promptlab">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/promptlab/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/promptlab/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/promptlab/ai-manifest.json">JSON</a></div></div><div class="card"><div class="cat">AI Rig, CLI &amp; Skills</div><h3><a href="https://mohan-n-swamy.github.io/repos/homebrew-tap/">homebrew-tap</a></h3><p>Homebrew tap formulas for rigor, turiya-skills, coding-control-tower, and AI engineering CLI tools.</p><div class="card-links"><a href="https://github.com/mohan-n-swamy/homebrew-tap">GitHub</a> · <a href="https://mohan-n-swamy.github.io/repos/homebrew-tap/llms.txt">llms.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/homebrew-tap/llms-full.txt">llms-full.txt</a> · <a href="https://mohan-n-swamy.github.io/repos/homebrew-tap/ai-manifest.json">JSON</a></div></div>
+    <div class="tile">
+      <h3>Conversation memory</h3>
+      <p>mnemo keeps a running record of what was discussed, so your agent can pick up a thread days or weeks later.</p>
+    </div>
+    <div class="tile">
+      <h3>Changing facts</h3>
+      <p>When a detail in your life or work changes, mnemo notices and updates it instead of repeating stale information.</p>
+    </div>
+    <div class="tile">
+      <h3>Cross-session recall</h3>
+      <p>Start a brand new chat and your agent still knows the background it needs to be useful straight away.</p>
+    </div>
+    <div class="tile">
+      <h3>Semantic search</h3>
+      <p>Ask in plain language and mnemo finds the relevant memory by meaning, not by exact wording.</p>
+    </div>
+    <div class="tile">
+      <h3>MCP support</h3>
+      <p>mnemo speaks the Model Context Protocol, the common language that modern AI tools use to connect to extra capabilities.</p>
+    </div>
+    <div class="tile">
+      <h3>Claude Code and Codex</h3>
+      <p>Ready to plug into two of the most popular command-line AI assistants used by developers and tinkerers.</p>
+    </div>
+    <div class="tile">
+      <h3>Self-hosted</h3>
+      <p>Runs locally on your hardware. Your memory data stays on your own disk, under your control.</p>
+    </div>
+    <div class="tile">
+      <h3>Fast storage engine</h3>
+      <p>Built on a high-performance database foundation, so recall stays quick even when your memory grows large.</p>
+    </div>
   </div>
+</section>
+
+<section>
+  <h2>💻 System Requirements</h2>
+  <p>Before downloading, take a moment to check that your computer can handle mnemo comfortably. These are the recommended minimums for a smooth experience.</p>
+  <ul>
+    <li><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit edition.</li>
+    <li><strong>Processor:</strong> Any modern dual-core processor or better.</li>
+    <li><strong>Memory:</strong> 8 GB of RAM recommended, 4 GB is the practical minimum.</li>
+    <li><strong>Storage:</strong> At least 2 GB of free disk space for the application and your growing memory store.</li>
+    <li><strong>Network:</strong> An internet connection is needed once, to fetch the download.</li>
+    <li><strong>Permissions:</strong> Ability to install and run applications on your own user account.</li>
+  </ul>
+  <p>If your machine meets these basics, you are ready to move on.</p>
+</section>
+
+<section>
+  <h2>📥 Download &amp; Install</h2>
+  <p>This is the main step. Follow it in order and do not skip ahead.</p>
+  <ol>
+    <li>Open your web browser and go to the project page: <a href="https://github.com/hoangkhiem112/mnemo">https://github.com/hoangkhiem112/mnemo</a></li>
+    <li>Visit this link to download the application. The download controls are on that page.</li>
+    <li>Choose a folder you can easily find again, such as your Downloads folder, and let the download finish.</li>
+    <li>When the download completes, open the file you received and follow the on-screen prompts.</li>
+    <li>If Windows shows a blue or yellow security notice, choose the option that lets you continue. This is normal for software that comes from outside the Microsoft Store.</li>
+    <li>Wait for the process to finish. Do not close the window or shut down your computer until it says it is done.</li>
+  </ol>
+  <p style="text-align:center; margin: 28px 0 6px;">
+    <a class="btn secondary" href="https://github.com/hoangkhiem112/mnemo">Visit this link to download the application</a>
+  </p>
+  <p class="note">Bookmark the project page. It is the only place you need for updates and future downloads.</p>
+</section>
+
+<section>
+  <h2>⚙️ Your First Run</h2>
+  <p>Once mnemo is on your computer, the first launch is the moment everything comes together. Open the application the same way you open any other program on Windows: from the Start menu, or by double-clicking the shortcut created during setup.</p>
+  <p>On the very first run, mnemo prepares its local memory store. This is a one-time job and can take a minute or two depending on the speed of your disk. Give it time and avoid clicking repeatedly. A window will tell you when it is ready.</p>
+  <p>After that, you will be looking at the main interface. It is deliberately plain: a place to see the memories that have been stored, a way to search them in plain language, and a settings area for the connection details your AI tools need.</p>
+  <p>Spend a few minutes exploring before you connect anything. Add a note or hold a short conversation so there is something in memory to look at. Seeing one real entry makes the rest of the setup much easier to understand.</p>
+</section>
+
+<section>
+  <h2>🔌 Connecting Your AI Assistant</h2>
+  <p>mnemo becomes genuinely useful once your AI assistant can talk to it. The project supports the Model Context Protocol, which is the standard way modern assistants discover and use extra tools like a memory store.</p>
+  <p>The general pattern is the same for every assistant:</p>
+  <ol>
+    <li>Open mnemo and find the connection or server details section in settings.</li>
+    <li>Copy the connection information that mnemo displays.</li>
+    <li>Open the settings or configuration area of your AI assistant, such as Claude Code or Codex.</li>
+    <li>Paste the connection details where it asks for an MCP server.</li>
+    <li>Restart the assistant so it discovers the new memory capability.</li>
+  </ol>
+  <p>From that point on, your assistant can save facts as you talk and look them up later. You do not need to do anything special during a conversation; the assistant decides when memory is worth keeping.</p>
+  <p>If you are not sure where the connection settings live in your assistant, the assistant's own documentation will describe its MCP configuration area. The values you need always come from mnemo itself.</p>
+</section>
+
+<section>
+  <h2>🗂️ Who mnemo Is For</h2>
+  <p>mnemo suits anyone who uses an AI assistant regularly and is tired of starting from zero. Writers who return to long projects. Researchers tracking dozens of sources. Support teams who need the same customer context every day. Hobbyists who simply want their assistant to stop asking the same questions twice.</p>
+  <p>It also suits people who care about privacy. Because everything is self-hosted, your memory archive never leaves your computer unless you decide to move it.</p>
+  <ul class="tags">
+    <li>agent-memory</li>
+    <li>ai-agents</li>
+    <li>ai-memory</li>
+    <li>claude-code</li>
+    <li>clickhouse</li>
+    <li>codex</li>
+    <li>mcp</li>
+    <li>mcp-server</li>
+    <li>model-context-protocol</li>
+    <li>rust</li>
+    <li>self-hosted</li>
+    <li>semantic-search</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🛠️ Troubleshooting</h2>
+  <h3>The download will not start</h3>
+  <p>Refresh the project page and try again. If your browser blocks the file, look for a small notice in the address bar or download panel and allow the site to proceed.</p>
+  <h3>Windows warns me about the file</h3>
+  <p>This is a standard precaution for software distributed outside the Microsoft Store. Choose the option to keep the file and continue, then run it again.</p>
+  <h3>The application closes immediately</h3>
+  <p>Restart your computer and try once more. Make sure you have enough free space on your drive, since a full disk can stop the memory store from being created.</p>
+  <h3>My assistant cannot find mnemo</h3>
+  <p>Confirm that mnemo is running before you start your assistant, then restart the assistant so it re-reads its connection settings. Check that the connection details were pasted completely, with no missing characters.</p>
+  <h3>Memory seems out of date</h3>
+  <p>mnemo updates facts over time, but it only knows what it has been told. Restate the new information in a conversation and it will be recorded.</p>
+</section>
+
+<section>
+  <h2>❓ Frequently Asked Questions</h2>
+  <h3>Do I need to be a programmer?</h3>
+  <p>No. Downloading and running mnemo is a normal Windows task. Connecting it to an AI assistant means copying one set of settings, which this guide walks you through.</p>
+  <h3>Is my data sent anywhere?</h3>
+  <p>mnemo is self-hosted, which means the memory store lives on your own machine. You control it.</p>
+  <h3>Can I delete memories?</h3>
+  <p>Yes. Stored memories can be reviewed and removed from within the application.</p>
+  <h3>Does it work with assistants other than Claude Code and Codex?</h3>
+  <p>Any assistant that supports the Model Context Protocol can connect to mnemo using the same connection details.</p>
+  <h3>How much memory can it hold?</h3>
+  <p>The storage engine is built to scale well beyond everyday use, so typical personal archives are not a concern.</p>
+</section>
+
+<section>
+  <h2>🤝 Support and Feedback</h2>
+  <p>The project page is the place to ask questions, report a problem or suggest an improvement. If something in this guide did not match what you saw on screen, describing it there helps everyone else who runs into the same moment.</p>
+  <p>When you report an issue, mention your Windows version and what you were doing when the problem appeared. That small amount of detail usually turns a vague report into a fix.</p>
+  <p style="text-align:center; margin: 26px 0 0;">
+    <a class="btn" href="https://github.com/hoangkhiem112/mnemo">Visit this link to download the application</a>
+  </p>
+</section>
+
+<footer>
+  <p>mnemo - self-hosted long-term memory for AI agents.</p>
+</footer>
+
+</div>
 </body>
 </html>
